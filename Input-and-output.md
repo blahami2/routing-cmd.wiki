@@ -29,8 +29,8 @@
   <priority>TIME</priority>
   <data>
     <output id="1">
-      <time result="155" accuracy="98"/>
-      <length result="15515" accuracy="99"/>
+      <time result="155" unit="s" accuracy="98"/>
+      <length result="15515" unit="m" accuracy="99"/>
     </output>
     <output id="2">
     ...
@@ -45,8 +45,28 @@
   <source>HERE</source>
   <data>
     <output id="1">
-      <time result="155"/>
-      <length result="15515"/>
+      <time result="155" unit="s"/>
+      <length result="15515" unit="m"/>
+    </output>
+    <output id="2">
+    ...
+  </data>
+</root>
+```
+
+
+## Execution output
+```xml
+<root>
+  <version>1</version>
+  <algorithm>DIJKSTRA</algorithm>
+  <priority>TIME</priority>
+  <data>
+    <output id="1">
+      <node_searching time="12" unit="ms"/>
+      <routing time="101" unit="ms"/>
+      <route_building time="1" unit="ms"/>
+      <path_loading time="8" unit="ms"/>
     </output>
     <output id="2">
     ...
