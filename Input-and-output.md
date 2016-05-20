@@ -2,7 +2,7 @@
 * XML format
 
 ## Input
-```
+```xml
 <root>
   <input_type>SQLITE</input_type>
   <input_properties>path/input.properties</input_properties>
