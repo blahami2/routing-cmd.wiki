@@ -15,6 +15,7 @@
       <from latitude="..." longitude="..."/>
       <to latitude="..." longitude="..."/>
     </input>
+    <input id="2">
     ...
   </data>
 </root>
@@ -31,6 +32,7 @@
       <time result="155" accuracy="98"/>
       <length result="15515" accuracy="99"/>
     </output>
+    <output id="2">
     ...
   </data>
 </root>
@@ -46,6 +48,7 @@
       <time result="155"/>
       <length result="15515"/>
     </output>
+    <output id="2">
     ...
   </data>
 </root>
