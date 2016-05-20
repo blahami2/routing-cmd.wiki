@@ -38,6 +38,7 @@
 ## Reference output
 ```xml
 <root>
+  <source>HERE</source>
   <data>
     <output>
       <time result="155"/>
