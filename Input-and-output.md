@@ -60,6 +60,7 @@
 ```xml
 <root>
   <version>1</version>
+  <runs>1</runs>
   <algorithm>DIJKSTRA</algorithm>
   <priority>TIME</priority>
   <average>
