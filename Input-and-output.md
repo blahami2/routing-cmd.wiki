@@ -5,6 +5,7 @@
 ```xml
 <root>
   <version>1</version>
+  <runs>1</runs>
   <input_type>SQLITE</input_type>
   <input_properties>path/input.properties</input_properties>
   <reference_output>path/reference_output.xml</reference_output>
