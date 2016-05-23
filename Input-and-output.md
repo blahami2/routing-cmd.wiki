@@ -61,6 +61,12 @@
   <version>1</version>
   <algorithm>DIJKSTRA</algorithm>
   <priority>TIME</priority>
+  <average>
+    <node_searching time="12" unit="ms"/>
+    <routing time="101" unit="ms"/>
+    <route_building time="1" unit="ms"/>
+    <path_loading time="8" unit="ms"/>
+  </average>
   <data>
     <output id="1">
       <node_searching time="12" unit="ms"/>
